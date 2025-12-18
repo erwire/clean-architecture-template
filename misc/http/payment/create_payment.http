@@ -1,0 +1,32 @@
+### PaymentType == CASH
+POST http://localhost:3000/api/payment
+Content-Type: application/json
+
+{
+  "user_id": "fef110ca-ef3f-4c5b-90d1-3a70be5013cc",
+  "order_id": "a45929b5-75bd-4ad3-ace7-9575a2b0edb4",
+  "amount": 100,
+  "payment_type": "cash"
+}
+
+### PaymentType == CARD
+POST http://localhost:3000/api/payment
+Content-Type: application/json
+
+{
+  "user_id": "fef110ca-ef3f-4c5b-90d1-3a70be5013cc",
+  "order_id": "a45929b5-75bd-4ad3-ace7-9575a2b0edb4",
+  "amount": 100,
+  "payment_type": "card"
+}
+
+### PaymentType == FPS
+POST http://localhost:3000/api/payment
+Content-Type: application/json
+
+{
+  "user_id": "fef110ca-ef3f-4c5b-90d1-3a70be5013cc",
+  "order_id": "a45929b5-75bd-4ad3-ace7-9575a2b0edb4",
+  "amount": 100,
+  "payment_type": "fps"
+}
